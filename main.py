@@ -15,7 +15,8 @@ bot = commands.Bot (command_prefix="!",case_insensitive =True,intents=intents)
 GUILD_IDS = [
     1460209877740949588,
     1199502837139390615,
-    1321107367814889492]
+    1321107367814889492,
+    ]
 
 @bot.event
 async def on_ready():
